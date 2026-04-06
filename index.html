@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" />
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .hero {
+            background-image: url("img/SEEE.jpg");
+            background-size: cover;
+            background-position: center;
+            min-height: 0;
+        }
+
+        .overlay {
+            background-color: rgb(0, 0, 0, 0.5);
+            min-height: 80vh;
+        }
+
+        .contact-box {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            overflow: hidden;
+            }
+
+            .contact-left {
+            background: #f8f9fc;
+            padding: 30px;
+            }
+
+            .icon-box {
+            width: 45px;
+            height: 45px;
+            background: #3b6eea;
+            color: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            }
+
+            .contact-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+            }
+
+            .form-control {
+            border: none;
+            border-bottom: 1px solid #ccc;
+            border-radius: 0;
+            }
+
+            .form-control:focus {
+            box-shadow: none;
+            border-bottom: 2px solid #3b6eea;
+            }
+            .dropdown-menu {
+            z-index: 9999;
+            }
+    </style>
+</head>
+<body>
+
+<!--NAVBAR-->
+
+<nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+    <div class="container" style="height: 60px;">
+         <a class="navbar-brand" href="#">
+            <img src="img/ini lofoo.jpeg" alt="Logo" width="30" height="30" class="d-inline-block align-text-top"> SMK DIGITAL</a>
+        <nav class="navbar navbar-expand-lg bg-body-dark">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Visi Misi">Visi Misi</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Data Siswa">Data Siswa</a>
+        </li>
+            <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Jurusan </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="rpl.html">PPLG</a></li> 
+            <li><a class="dropdown-item" href="tkj.html">TJKT</a></li>
+            <li><a class="dropdown-item" href="busana.html">Busana</a></li>
+            <li><a class="dropdown-item" href="kuliner.html">Kuliner</a></li>
+            <li><a class="dropdown-item" href="otomotif.html">Otomotif</a></li>
+            <li><a class="dropdown-item" href="#">Lihat selenkapnya..</a></li>
+          </ul>
+        </li>
+      </div>
+    </div>
+    </nav>
+</nav>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+<!-- HERO SELECTION -->
+    <div class="hero">
+        <div class="overlay d-flex justify-content-center align-items-center text-center">
+            <div class="text-white">
+                <h1 class="display-5 fw-bold">Sistem Manajement Siswa</h1>
+                <p class="fs-5">Kelola data kehadiran, profil, dan status akademik siswa lebih mudah dan efisien.</p>
+                <button class="btn btn-primary btn-Ig">Lihat Tabel</button>
+                <button type="button" class="btn btn-outline-light position-relative">Paduan
+                 <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"> Baru
+              <span class="visually-hidden">unread messages</span>
+            </button>
+            </div>
+        </div>
+     </div>
+     
+    <div class="container mt-3"> 
+      <div class="card" style="width: 70rem;">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item"><a href="#">Dashboard</a></li>
+            <li class="breadcrumb-item"><a href="#">Visi Misi</a></li>
+            <li class="breadcrumb-item"><a href="#">Jurusan</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Data Siswa 2026</li>
+            </ol>
+         </nav>
+      </div>
+    </div>
+
+
+<!-- ICONS -->
+    <section class="py-5">
+        <div class="container">
+        <h2 class="text-center mb-5">Mengapa SMK Digital</h2>
+
+        <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="d-flex">
+            <i class="bi bi-mortarboard-fill text-primary me-3" style="font-size: 60px;"></i>
+
+            <div>
+            <h5>Lulusan</h5>
+                <p>SMK Digital meluluskan banyak siswa yang tidak hanya bekerja namun juga berwirausaha dan sekolah tinggi.</p>
+            </div>
+            </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="d-flex">
+            <i class="bi bi-award-fill text-primary me-3" style="font-size: 60px;"></i>
+
+            <div>
+            <h5>Prestasi</h5>
+                <p>SMK Digital mendapat beberapa prestasi baik dari tingkat lokal sampai internasional.</p>
+            </div>
+            </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="align-items-start d-flex">
+            <i class="bi bi-building-fill text-primary me-3" style="font-size: 60px;"></i>
+
+            <div>
+            <h5>Fasilitas</h5>
+                <p>SMK Digital memiliki lingkungan belajar yang nyaman serta kelengkapan sarana dan prasarana.</p>
+            </div>
+            </div>
+            </div>
+            </div>
+            <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="d-flex">
+            <i class="bi bi-book-half text-primary me-3" style="font-size: 60px;"></i>
+
+            <div>
+            <h5>Kurikulum</h5>
+                <p>Kurikulum SMK Digital menerapkan Kurikulum Merdeka untuk semua tingkat/kelasnya.</p>
+            </div>
+            </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="d-flex">
+            <i class="bi bi-people-fill text-primary me-3" style="font-size: 60px;"></i>
+
+            <div>
+            <h5>Budaya Industri</h5>
+                <p>SMK Digital telah menerapkan beberapa budaya industri di lingkungan sekolah.</p>
+            </div>
+         </div>
+         </div>
+        </div>
+    </section>
+
+<!--TABEL-->
+<section id="Visi Misi" style="height:100vh; padding-top:80px;">
+
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Visi & Misi Lembaga</h2>
+         <div class="row">
+        <!-- VISI -->
+             <div class="col-md-6 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-primary text-white text-center">VISI SEKOLAH</div>
+
+                    <div class="card-body d-flex align-items-center">
+                        <p class="card-text text-center" style="font-size: 20px;">
+                            "Menciptakan Insan Bertaqwa yang Solutif, Santun, Optimis, Lugas, Teram pil dan Inovatif, Guna Menjujung Martabat Bangsa."
+                        </p>
+                    </div>
+                </div>
+            </div> 
+
+        <!-- MISI -->
+        <div class="col-md-6 mb-3">
+            <div class="card h-100 shadow-sm">
+            <div class="card-header bg-dark text-white text-center"> MISI SEKOLAH </div>
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex align-items-start small">
+                            <span class="badge bg-primary rounded-pill me-2">01</span>Excelent; Meningkatkan pelayanan pada siswa dengan mengedepankan pembelajaran yang berpihak pada siswa</li>
+                        <li class="list-group-item d-flex align-items-start small">
+                            <span class="badge bg-primary rounded-pill me-2">02</span>Smart; Mengembangkan keunggulan dengan mengedepankan sikap mandiri, kreatif dan kolaboratif sesuai dengan profil pelajar pancasila</li>
+                        <li class="list-group-item d-flex align-items-start small">
+                            <span class="badge bg-primary rounded-pill me-2">03</span>Attainable; Mewujudkan sekolah sekolah sebagai wadah kreasi, inovasi untuk pengembangan ilmu pengetahuan dan teknologi</li>
+                        <li class="list-group-item d-flex align-items-start small">
+                            <span class="badge bg-primary rounded-pill me-2">04</span>Timebound; Menciptakan sekolah yang menerapkan perencanaan berbasis data dan melibatkan seluruh warga sekolah</li>
+                        <li class="list-group-item d-flex align-items-start small">
+                            <span class="badge bg-primary rounded-pill me-2">05</span>Actual; Mendidik dan melatih peserta didik sesuai kebutuhan dunia kerja</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <br>
+
+<!--CARD-->
+        <div class="container">
+            <h2 class="text-center md-4 fw-bold" id="jurusan">Ringkasan Angkatan per Jurusan</h2>
+
+            <br>
+            <div class="row g-0 justify-content-center mb-4">
+                <div class="card-group">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="img/gambar rpl.jpg" class="card-img-top" alt="PPLG" style="height: 200px; object-fit: cover;">
+                         <div class="card-body">
+                            <div>
+                                <span class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-danger">Terpopuler</span>
+                            </div>
+                            <h5 class="card-title text-primary fw-bold">PPLG</h5>
+                            <p class="card-text text-muted small">Pengembangan Perangkat Lunak & Gim. Fokus Pada Coding, Web, dan Mobile Apps.</p>
+                            <p class="card-text mb-0"><strong>Siswa:</strong> 120 orang</p>
+                            <p class="card-text"><strong>Lab:</strong> 4 ruangan</p>
+                            <p class="card-text"><strong>Kouta terisi:</strong> (100/150)</p>
+                            <div>
+                            <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 70%">
+                            </div>
+                            </div>
+                            <div class="text-end mt-3">
+                                <p><a href="rpl.html" class="btn btn-outline-primary">Baca selengkapnya..<i class="bibi-arrow-right"></i></a></p>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="img/tjksjs.webp" class="card-img-top" alt="tjkt" style="height: 200px; object-fit: cover;">
+                        <div class="card-body ">
+                            <h5 class="card-title text-primary fw-bold">TJKT</h5>
+                            <p class="card-text text-muted small">Teknik Jaringan Komputer & Telekomunikasi. Ahli dalam Infrastruktur Server dan Jaringan.</p>
+                            <p class="card-text mb-0"><strong>Siswa:</strong> 115 orang</p>
+                            <p class="card-text"><strong>Lab:</strong> 3 ruangan</p>
+                            <p class="card-text"><strong>Kouta terisi:</strong> (120/150)</p>
+                            <div>
+                            <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%">
+                            </div>
+                            </div>
+                            <div class="text-end mt-3">
+                                <p><a href="tkj.html " class="btn btn-outline-primary">Baca selengkapnya..<i class="bibi-arrow-right"></i></a></p>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="img/KULINER.jpg" class="card-img-top" alt="kuliner" style="height: 200px; object-fit: cover;">
+                        <div class="card-body ">
+                            <h5 class="card-title text-primary fw-bold">KULINER</h5>
+                            <p class="card-text text-muted small">Seni Kuliner & Tata Boga, Menciptakan tenaga Profesional di Bidang Hospitalyty dan Restoran.</p>
+                            <p class="card-text mb-0"><strong>Siswa:</strong> 115 orang</p>
+                            <p class="card-text"><strong>Dapur:</strong> 3 Standar Industri</p>
+                            <p class="card-text"><strong>Kouta terisi:</strong> (95/150)</p>
+                            <div>
+                            <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 45%"></div>
+                            </div>
+                            </div>
+                             <div class="text-end mt-3">
+                                <p><a href="kuliner.html" class="btn btn-outline-primary">Baca selengkapnya..<i class="bibi-arrow-right"></i></a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="container">
+
+            <div class="row g-10 justify-content-center mb-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="img/busana gambar.jpg" class="card-img-top" alt="PPLG" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">BUSANA</h5>
+                            <p class="card-text text-muted small">Desain dan Produksi Busana, Fokus Pada Kreativitas Fashion dan Teknik Menjahit Modern</p>
+                            <p class="card-text mb-0"><strong>Siswa:</strong> 90 orang</p>
+                            <p class="card-text"><strong>Studio:</strong> 2 Workshop</p>
+                            <p class="card-text"><strong>Kouta terisi:</strong> (150/150)</p>
+                            <div>
+                            <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 100%"></div>
+                            </div>
+                            </div>
+                             <div class="text-end mt-3">
+                                <p><a href="busana.html" class="btn btn-outline-primary">Baca selengkapnya..<i class="bibi-arrow-right"></i></a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="img/sekolah-teknik-otomotif.webp" class="card-img-top" alt="PPLG" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">OTOMOTIF</h5>
+                            <p class="card-text text-muted small">Teknik Kendaraan Ringan, Mempelajari Mesin, Kelistrikan mobil, dan Manajement Bengkel.</p>
+                            <p class="card-text mb-0"><strong>Siswa:</strong> 130 orang</p>
+                            <p class="card-text mn-0"><strong>Bengkel:</strong> 1 Unit Produksi</p>
+                            <p class="card-text"><strong>Kouta terisi:</strong> (140/150)</p>
+                            <div>
+                            <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 95%"></div>
+                            </div>
+                            </div>
+                            <div class="text-end mt-3">
+                                <p><a href="otomotif.html" class="btn btn-outline-primary">Baca selengkapnya..<i class="bibi-arrow-right"></i></a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+<!-- KOLOM -->
+<div class="container-fluid bg-primary mt-5">
+    <div class="container">
+        <div class="row g-4 align-items-center justify-content-center py-5 text-center text-md-start">
+
+            <div class="col-md-3">
+                <div class="d-flex gap-2 align-items-center justify-content-center justify-content-md-start">
+                    <i class="bi bi-people-fill text-light" style="font-size: 35px;"></i>
+                    <div>
+                        <h6 class="fw-bold text-light mb-0">2369</h6>
+                        <p class="text-light mb-0">Siswa Aktif</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="d-flex gap-2 align-items-center justify-content-center justify-content-md-start">
+                    <i class="bi bi-star-fill text-light" style="font-size: 35px;"></i>
+                    <div>
+                        <h6 class="fw-bold text-light mb-0">95%</h6>
+                        <p class="text-light mb-0">Keterserapan</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="d-flex gap-2 align-items-center justify-content-center justify-content-md-start">
+                    <i class="bi bi-file-earmark-text-fill text-light" style="font-size: 35px;"></i>
+                    <div>
+                        <h6 class="fw-bold text-light mb-0">A</h6>
+                        <p class="text-light mb-0">Akreditasi</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="d-flex gap-2 align-items-center justify-content-center justify-content-md-start">
+                    <i class="bi bi-diagram-3-fill text-light" style="font-size: 35px;"></i>
+                    <div>
+                        <h6 class="fw-bold text-light mb-0">130</h6>
+                        <p class="text-light mb-0">Mitra Kerja</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CARD TABEL -->
+<section id="Data Siswa" style="height:100vh; padding-top:80px;">
+
+<div class="container mt-5">
+    <h3 class="text-center fw-bold">Tabel Data Siswa</h3>
+    <p class="text-center text-muted">Kelola status dan administrasi siswa secara real-time</p>
+
+    <div class="alert alert-info alert-dismissible fade show text-center">
+        <strong>Info!</strong> Klik tombol <b>Edit</b> untuk mengubah data profil siswa.
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+
+    <div class="text-end mb-3">
+        <button class="btn btn-outline-secondary">Ekspor ke Excel</button>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalSiswa">
+            Tambah Data Siswa
+        </button>
+    </div>
+
+    <div class="card shadow">
+        <div class="card-body p-0">
+
+            <table class="table table-hover text-center align-middle mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th>No</th>
+                        <th>Foto</th>
+                        <th>Nama</th>
+                        <th>Kelas</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>
+                            <div class="position-relative d-inline-block">
+                                <img src="img/siswa 2.jpg" class="rounded-circle" width="40" height="40">
+                                <span class="position-absolute top-0 start-100 translate-middle p-2 bg-warning border border-light rounded-circle"></span>
+                            </div>
+                        </td>
+                        <td>Dewi Persik</td>
+                        <td>X PPLG 2</td>
+                        <td><span class="badge bg-warning">Izin</span></td>
+                        <td>
+                            <button class="btn btn-warning btn-sm">Edit</button>
+                            <button class="btn btn-danger btn-sm">Hapus</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>
+                            <div class="position-relative d-inline-block">
+                                <img src="img/siswa3.jpeg" class="rounded-circle" width="40" height="40">
+                                <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle"></span>
+                            </div>
+                        </td>
+                        <td>Inul Daratista</td>
+                        <td>X PPLG 3</td>
+                        <td><span class="badge bg-danger">Tidak Hadir</span></td>
+                        <td>
+                            <button class="btn btn-warning btn-sm">Edit</button>
+                            <button class="btn btn-danger btn-sm">Hapus</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>
+                            <div class="position-relative d-inline-block">
+                                <img src="img/hasto.jpg" class="rounded-circle" width="40" height="40">
+                                <span class="position-absolute top-0 start-100 translate-middle p-2 bg-success border border-light rounded-circle"></span>
+                            </div>
+                        </td>
+                        <td>Ivan Gunawan</td>
+                        <td>X PPLG 1</td>
+                        <td><span class="badge bg-success">Hadir</span></td>
+                        <td>
+                            <button class="btn btn-warning btn-sm">Edit</button>
+                            <button class="btn btn-danger btn-sm">Hapus</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- MODAL--->
+<div class="modal fade" id="modalSiswa">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Tambah Siswa Baru</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <form>
+                    <input type="text" class="form-control mb-3" placeholder="Nama Lengkap">
+
+                    <select class="form-control mb-3">
+                        <option>Pilih Kelas</option>
+                        <option>X</option>
+                        <option>XI</option>
+                        <option>XII</option>
+                    </select>
+
+                    <input type="file" class="form-control">
+                </form>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button class="btn btn-primary">Simpan Data</button>
+            </div>
+        </div>
+    </div>
+</div>     
+</br>
+
+<!-- PANAGION -->
+                <nav class="d-flex justify-content-center">
+            <ul class="pagination">
+            <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+            </ul>
+        </div>
+        </nav>
+
+<!-- PROGRES -->
+
+<div class="container mt-6 text-center">
+    <h3 class="text-center fw-bold">Statistik Kehadiran</h3>
+    <p class="text-muted">kelola status dan administrasi siswa secara real-time</p>
+   </br>
+<div class="progress-stacked mb-4 align-items-center" style="height: 30px;">
+  <div class="progress" role="progressbar" aria-label="Segment one" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="height: 50px; width: 50%">
+    <div class="progress-bar bg-success">Hadir 50%</div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Segment two" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100" style="height: 50px; width: 50%">
+    <div class="progress-bar bg-warning">Izin 50%</div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Segment three" aria-label="example 20px high" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="height: 50px; width: 50%">
+    <div class="progress-bar bg-danger">Tidak Hadir 50%</div>
+  </div>
+</div>
+
+
+<!--CARD MENTOR -->
+
+    <h1 class="text-center">MENTOR</h1>
+    <p class="text-center"> bersama mentor luar negeri yang berpengalaman</p>
+
+    <div class="container">
+    <div class="row">
+
+    <div class="col-md-3 ">
+      <div class="card">
+        <img src="img/oliv.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center">Walber White</h5>
+          <p class="card-text text-center text-secondary">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+          <div class="text-center">
+          <i class="bi bi-twitter-x text-secondary"></i>
+          <i class="bi bi-facebook text-secondary"></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="img/dafaa.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center">Sarah Jhinson</h5>
+          <p class="card-text text-center text-secondary">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+          <div class="text-center">
+          <i class="bi bi-twitter-x text-secondary"></i>
+          <i class="bi bi-facebook text-secondary"></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="img/ini ivv.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center">Wiliam Anderson</h5>
+          <p class="card-text text-center text-secondary">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+          <div class="text-center">
+          <i class="bi bi-twitter-x text-secondary"></i>
+          <i class="bi bi-facebook text-secondary "></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="img/icunkk.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center">Amanda Rose</h5>
+          <p class="card-text text-center text-secondary">
+            Some quick example text to build on the card title and make up the bulk of the card’s content.
+          </p>
+           <div class="text-center">
+          <i class="bi bi-twitter-x text-secondary"></i>
+          <i class="bi bi-facebook text-secondary"></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+</br>
+
+<!-- KOLOM -->
+
+    <div class="container-fluid bg-primary text-white py-5">
+            <div class="container text-center">
+                <h3 class="fw-bold mb-3">KERJA SAMA KAMI</h3>
+                <p class="mb-4"> Membangun sinergi strategis bersama mitra terpercaya untuk menghadirkan solusi inovatif dan <br> berkelanjutan di setiap langkah kami.</p>
+                <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap">
+                    <img src="img/ibm.svg" class="mx-3" style="width: 100px;">
+                    <img src="img/microsoft.svg" class="mx-3" style="width: 160px;">
+                    <img src="img/google.svg" class="mx-3" style="width: 120px;">
+                    <img src="img/facebook.svg" class="mx-3" style="width: 120px;">
+                    <img src="img/ibm.svg" class="mx-3" style="width: 100px;">
+                </div>
+            </div>
+        </div>
+        <br>
+   
+
+<!-- HUBUNGI KAMI -->
+    <div class="container py-5">
+
+     <div class="text-center mb-5">
+        <h4 class="fw-bold">Hubungi Kami</h4>
+        <small class="text-muted">Hubungi kami untuk informasi lebih lanjut</small>
+    </div>
+
+  <div class="contact-box shadow rounded overflow-hidden">
+    <div class="row g-0">
+
+      <!-- KIRI -->
+      <div class="col-md-4 bg-light p-4">
+
+        <!-- ITEM -->
+        <div class="d-flex align-items-start mb-4">
+          <div class="icon-box bg-primary text-white me-3">
+            <i class="bi bi-geo-alt-fill"></i>
+          </div>
+          <div>
+            <div class="fw-bold">Lokasi Kami</div>
+            <small class="text-muted">Jl. Merdeka Raya, Jakarta Selatan</small>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-start mb-4">
+          <div class="icon-box bg-primary text-white me-3">
+            <i class="bi bi-telephone-fill"></i>
+          </div>
+          <div>
+            <div class="fw-bold">Telephone</div>
+            <small class="text-muted">+85999345456</small>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-start">
+          <div class="icon-box bg-primary text-white me-3">
+            <i class="bi bi-envelope-fill"></i>
+          </div>
+          <div>
+            <div class="fw-bold">Email</div>
+            <small class="text-muted">smkdigital@gmail.com</small>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- KANAN -->
+      <div class="col-md-8 p-7">
+
+        <small class="text-primary fw-bold">BUTUH BANTUAN?</small>
+        <h5 class="fw-bold mb-4">Kirim Pesan</h5>
+
+        <form>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <input type="text" class="form-control" placeholder="Masukkan Nama">
+            </div>
+
+            <div class="col-md-6 mb-3">
+              <input type="email" class="form-control" placeholder="Masukkan Email">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Masukkan Subjek">
+          </div>
+
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Pesan"></textarea>
+          </div>
+
+          <div class="text-end">
+            <button class="btn btn-primary px-4">Kirim Pesan</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+        <footer class="bg-dark text-white text-center py-3">
+        <small>© 2026 SMK DIGITAL. Seluruh Hak Cipta Dilindungi.</small>
+        </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</tbody>
+</html>
+
+        
+
+
+
+
+
+
+                        
+                  
+
+
+

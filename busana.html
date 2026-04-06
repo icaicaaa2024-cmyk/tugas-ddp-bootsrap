@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busana - SMK Digital</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(13,110,253,0.7)),
+              url("busana\ gambar.jpg");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 70px 0;
+      text-align: center;
+    }
+
+    .card-custom {
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border: none;
+    }
+
+    .fitur-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .fitur-icon {
+      width: 40px;
+      height: 40px;
+      background: #fff3ee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      color: #14d6fd;
+    }
+
+    .fasilitas-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .badge-custom {
+      background: #1498fd;
+      font-size: 11px;
+    }
+
+    .btn-daftar {
+      border-radius: 8px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+
+<body>
+
+   <!--NAVBAR-->
+
+<nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+    <div class="container" style="height: 60px;">
+         <a class="navbar-brand" href="#">
+            <img src="img/ini lofoo.jpeg" alt="Logo" width="30" height="30" class="d-inline-block align-text-top"> SMk DIGITAL</a>
+        <nav class="navbar navbar-expand-lg bg-body-dark">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Visi Misi">Visi Misi</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Data Siswa">Data Siswa</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Jurusan </a>
+    
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">PPLG</a></li>
+            <li><a class="dropdown-item" href="#">TJKT</a></li>
+            <li><a class="dropdown-item" href="#">Busana</a></li>
+            <li><a class="dropdown-item" href="#">Kuliner</a></li>
+            <li><a class="dropdown-item" href="#">Otomotif</a></li>
+            <li><a class="dropdown-item" href="#">Lihat selenkapnya..</a></li>
+          </ul>
+        </li>
+      </ul>
+      </div>
+    </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h3 class="fw-bold">DESAIN DAN PRODUKSI BUSANA</h3>
+    <p class="small">Jurusan yang membekali siswa dengan keterampilan di bidang fashion dan industri kreatif</p>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<div class="container my-5">
+  <div class="row g-4">
+
+    <!-- KIRI -->
+    <div class="col-md-8">
+      <div class="card card-custom p-4">
+
+        <h5 class="fw-bold">Mengembangkan Kreativitas dalam Dunia Fashion</h5>
+        <p class="text-muted small">
+          Jurusan Busana mempelajari desain pakaian, pembuatan pola, hingga produksi busana siap pakai dengan standar industri.
+        </p>
+
+        <!-- FITUR -->
+        <div class="row mt-3">
+          <div class="col-md-6">
+            <div class="fitur-box">
+              <div class="fitur-icon">
+                <i class="bi bi-pencil"></i>
+              </div>
+              <div>
+                <strong>Desain Fashion</strong><br>
+                <small class="text-muted">Sketsa & Konsep Busana</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="fitur-box">
+              <div class="fitur-icon">
+                <i class="bi bi-scissors"></i>
+              </div>
+              <div>
+                <strong>Produksi Busana</strong><br>
+                <small class="text-muted">Menjahit & Pola</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr>
+
+        <!-- FASILITAS -->
+        <h6 class="fw-bold">Fasilitas Unggulan</h6>
+
+        <div class="fasilitas-item">
+          <span>Workshop Jahit</span>
+          <span class="badge badge-custom">Lengkap</span>
+        </div>
+
+        <div class="fasilitas-item">
+          <span>Mesin Jahit Modern</span>
+          <span class="badge badge-custom">Tersedia</span>
+        </div>
+
+        <div class="fasilitas-item">
+          <span>Ruang Desain</span>
+          <span class="badge badge-custom">Nyaman</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- KANAN -->
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+
+        <div class="card-header bg-dark text-white text-center">Status Pendaftaran</div>
+
+        <div class="card-body">
+          <p>Kuota Terisi</p>
+
+          <div class="progress">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%">75%</div>
+          </div>
+        </div>
+
+        <div>
+          <button class="btn btn-primary w-100 text-white">DAFTAR SEKARANG</button>
+          <a href="../Semester 2/tugas_gabungan.html" class="btn btn-link w-100">← Kembali</a>
+        </div>
+      </div>
+
+      <!-- TESTIMONI -->
+      <div class="card card-custom mt-3">
+        <img src="img/busana gambar.jpg" class="img-fluid rounded-top">
+        <div class="p-3">
+          <small class="text-muted">
+            "Belajar di jurusan busana membuat saya bisa menciptakan karya sendiri"
+          </small>
+          <p class="mb-0 mt-2"><strong>- Siti, Alumni 2024</strong></p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center p-2 small">
+  © 2026 SMK DIGITAL
+</footer>
+
+</body>
+</html>
